@@ -1,1 +1,1 @@
-# nuoli-privacy
+Politique de confidentialité de Nuoli
